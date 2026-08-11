@@ -1,0 +1,7 @@
+@import "tailwindcss";
+.ipt { border:1px solid #cbd5e1; border-radius:6px; padding:5px 8px; font-size:13px; outline:none; }
+.btn { border:1px solid #cbd5e1; border-radius:6px; padding:5px 10px; font-size:13px; background:#fff; color:#334155; cursor:pointer; }
+.btn:hover { background:#f1f5f9; }
+.btn-primary { background:#6366f1; color:#fff; border-color:#6366f1; }
+.md p { margin:6px 0; color:#334155; }
+.md code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12px; }
